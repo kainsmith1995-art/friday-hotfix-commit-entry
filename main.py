@@ -1,10 +1,12 @@
 from pathlib import Path
 
+HOTFIX_SUBJECT: str = "Fix Friday deploy rollback loop; save checkout"
+
 
 def main() -> None:
     Path("/output").mkdir(parents=True, exist_ok=True)
     Path("/output/entry.txt").write_text(
-        "Fix Friday deploy rollback loop; save checkout",
+        HOTFIX_SUBJECT,
         encoding="utf-8",
     )
 
